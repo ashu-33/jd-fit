@@ -1,0 +1,35 @@
+JANE DOE
+Mumbai, India | jane.doe@example.com | +91 00000 00000 | linkedin.com/in/janedoe
+
+SUMMARY
+Marketing and project management professional with two years of experience
+running campaigns, coordinating cross-functional teams and building mobile
+apps. Interested in AI product management.
+
+EXPERIENCE
+
+Associate, Consulting and Research Firm                       Jan 2025 - Present
+Zinnov, Mumbai
+- Coordinated delivery timelines for four client research projects, tracking
+  scope, risks and milestones in weekly status reports
+- Built marketing collateral and market-sizing slides used in client proposals
+- Managed a team of three analysts and reviewed their work before client review
+
+Marketing Intern                                              Jun 2024 - Dec 2024
+Example Startup, Bengaluru
+- Ran email and social campaigns that grew newsletter subscribers by 30 percent
+- Analyzed campaign data in spreadsheets and reported results to the founder
+
+PROJECTS
+
+Aiyom (iOS app)
+- Designed, built and released an iOS app on the App Store
+- Wrote user onboarding and managed release notes and feedback
+
+EDUCATION
+
+Bachelor of Business Administration, Example University, 2023
+
+SKILLS
+Project management, marketing strategy, stakeholder communication, Swift,
+Excel, Python (basic), Git (basic)

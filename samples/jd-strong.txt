@@ -1,0 +1,27 @@
+Associate Product Manager, AI Tools
+Example AI Labs, Bengaluru (hybrid)
+
+About the role
+We're building AI-powered workflow tools for marketing and operations teams.
+You'll work across engineering, design and customer success to turn customer
+problems into shipped features.
+
+Responsibilities
+- Own the roadmap for our AI writing assistant, from discovery to launch
+- Write clear product specs and user stories, and prioritize the backlog
+- Coordinate delivery timelines with engineering and track milestones weekly
+- Define success metrics for AI features and report on them to leadership
+- Run user interviews and turn feedback into product decisions
+- Work with the team on prompt design and output quality reviews
+
+Requirements
+- 1 to 3 years of experience in product, project management or marketing
+- Experience managing cross-functional projects and stakeholder updates
+- Comfort with data: you can analyze campaign or product metrics in spreadsheets
+- Working knowledge of how LLMs work and their limitations
+- Experience building or shipping a mobile or web product is a plus
+- Strong written communication
+
+Nice to have
+- Basic Python or SQL
+- Experience with evaluation methods for AI outputs
