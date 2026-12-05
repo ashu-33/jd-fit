@@ -2,6 +2,7 @@ import os
 from dotenv import load_dotenv
 from rich import print
 
+version = 1.0
 load_dotenv()  # reads .env into environment variables
 
 name = os.getenv("APP_NAME")
