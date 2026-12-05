@@ -12,3 +12,4 @@ if not key:
     raise SystemExit("Missing FAKE_API_KEY. Did you create .env?")
 
 print(f"[bold green]{name}[/] is running. Key ends in ...{key[-3:]}")
+print("Good Bye")
